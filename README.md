@@ -58,7 +58,7 @@ WINDOW_SIZE = 550, 550
 
 ---
 
-## Project Strcture
+## Project Structure
 
 ```
 ramachandran-diagram-viewer/
