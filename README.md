@@ -2,16 +2,12 @@
 
 Create a simple Ramachandran diagram using a protein `.pdb` file.
 
----
-
 ## Table of Contents
 
 1. [Installation](#installation)
 2. [Usage](#usage)
 3. [Configuration](#configuration)
 4. [Project Structure](#project-structure)
-
----
 
 ## Installation
 
@@ -28,15 +24,11 @@ Create a simple Ramachandran diagram using a protein `.pdb` file.
 - run `make run` to compile and execute the program
 - run `make clean` to remove the executable
 
----
-
 ## Usage
 
 After compiling with `make run` or running `./ramac ramac.conf`, the program will read the input `.pdb` file specified in `ramac.conf` and display the corresponding Ramachandran diagram.
 
 ![Ramachandran Diagram Example for 2dhc.pdb](docs/ramachandran-2dhc-example.png)
-
----
 
 ## Configuration
 
@@ -55,8 +47,6 @@ Example config file:
 INPUT_FILE = data/2dhc.pdb
 WINDOW_SIZE = 550, 550
 ```
-
----
 
 ## Project Structure
 
